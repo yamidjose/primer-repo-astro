@@ -1,11 +1,31 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Tarjeta from "../components/tarjeta.astro";
+import "../styles/global.css";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title="Inicio">
+  <h1 class="text-3xl font-bold text-blue-400 mb-6 text-center">
+    🌟 Taller 2: Componentes dinámicos con Astro
+  </h1>
+
+  <div class="flex flex-wrap justify-center gap-6">
+    <Tarjeta 
+      titulo="Aprendiendo Astro"
+      descripcion="Astro es un framework rápido para construir sitios web modernos."
+      color="blue"
+    />
+
+    <Tarjeta 
+      titulo="Tailwind CSS"
+      descripcion="Un sistema de utilidades CSS que te permite diseñar sin salir del HTML."
+      color="purple"
+    />
+
+    <Tarjeta 
+      titulo="TypeScript"
+      descripcion="Agrega tipado fuerte a tu JavaScript para evitar errores."
+      color="green"
+    />
+  </div>
+</BaseLayout>
